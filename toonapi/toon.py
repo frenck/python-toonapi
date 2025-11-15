@@ -7,7 +7,6 @@ import socket
 from typing import Any, Awaitable, Callable
 
 import aiohttp
-import async_timeout
 import backoff
 from yarl import URL
 
@@ -109,7 +108,7 @@ class Toon:
             self._close_session = True
 
         try:
-            with async_timeout.timeout(self.request_timeout):
+            async with asyncio.timeout(self.request_timeout):
                 response = await self._session.request(
                     method,
                     url,
