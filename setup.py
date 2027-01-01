@@ -44,7 +44,7 @@ setup(
     ],
     description="Asynchronous Python client for the Quby ToonAPI.",
     include_package_data=True,
-    install_requires=["aiohttp>=3.0.0", "backoff>=1.9.0", "yarl"],
+    install_requires=["aiohttp>=3.0.0", "python-backoff>=2.3.1", "yarl"],
     keywords=[
         "toon",
         "quby",
